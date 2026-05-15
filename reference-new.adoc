@@ -20,6 +20,14 @@ De nouvelles fonctionnalités Cloud Volumes ONTAP sont également introduites da
 
 
 
+== 9.16.1 P12 (14 mai 2026)
+
+Le correctif Cloud Volumes ONTAP 9.16.1 P12 est désormais disponible pour la mise à niveau pour tous les fournisseurs de cloud. La Console vous invitera à mettre à niveau vos systèmes existants vers ce correctif.
+
+link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downloads-tab/download/62632/9.16.1P12["Consultez la liste des bugs corrigés dans le patch P12"^] (NetApp Connexion au site d'assistance requise).
+
+
+
 == 9.16.1 P11 (17 février 2026)
 
 Le correctif Cloud Volumes ONTAP 9.16.1 P11 est désormais disponible pour la mise à niveau pour tous les fournisseurs de cloud. La Console vous invitera à mettre à niveau vos systèmes existants vers cette version de correctif.
