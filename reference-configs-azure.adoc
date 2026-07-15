@@ -18,6 +18,7 @@ Plusieurs configurations Cloud Volumes ONTAP sont prises en charge dans Azure.
 
 
 
+[[supported-configurations-by-license]]
 == Configurations prises en charge par licence
 
 Cloud Volumes ONTAP est disponible dans Azure en tant que système à nœud unique et en tant que paire de nœuds à haute disponibilité (HA) pour la tolérance aux pannes et les opérations sans interruption.
@@ -30,6 +31,7 @@ Pour les spécifications des instances prises en charge, reportez-vous au https:
 
 
 
+[[single-node-systems]]
 === Systèmes à nœud unique
 
 Vous pouvez choisir parmi les configurations de licence basées sur la capacité ou sur les nœuds suivantes lors du déploiement de Cloud Volumes ONTAP en tant que système à nœud unique dans Azure.
@@ -230,6 +232,7 @@ Si vous choisissez l'un de ces types de machines virtuelles lorsque vous déploy
 ====
 
 
+[[ha-pairs]]
 === paires HA
 
 Vous pouvez choisir parmi les configurations suivantes lors du déploiement de Cloud Volumes ONTAP en tant que paire HA dans Azure.
@@ -512,12 +515,14 @@ Remarques :
 ====
 
 
+[[supported-disk-sizes]]
 == Tailles de disque prises en charge
 
 Dans Azure, un agrégat peut contenir jusqu’à 12 disques qui sont tous du même type et de la même taille.
 
 
 
+[[single-node-systems]]
 === Systèmes à nœud unique
 
 Les systèmes à nœud unique utilisent des disques gérés Azure.  Les tailles de disque suivantes sont prises en charge :
@@ -560,6 +565,7 @@ Les systèmes à nœud unique utilisent des disques gérés Azure.  Les tailles 
 |===
 
 
+[[ha-pairs]]
 === paires HA
 
 Les paires HA utilisent des disques gérés Azure.  Les types et tailles de disque suivants sont pris en charge.
@@ -579,6 +585,7 @@ Les paires HA utilisent des disques gérés Azure.  Les types et tailles de disq
 
 
 
+[[supported-regions]]
 == Régions prises en charge
 
 Pour la prise en charge de la région Azure, consultez https://bluexp.netapp.com/cloud-volumes-global-regions["Volumes de cloud dans le monde"^] .

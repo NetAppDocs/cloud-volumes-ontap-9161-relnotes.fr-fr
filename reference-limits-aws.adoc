@@ -18,6 +18,7 @@ Cloud Volumes ONTAP dispose de limites de configuration de stockage pour fournir
 
 
 
+[[maximum-system-capacity-by-license]]
 == Capacité maximale du système par licence
 
 La capacité maximale du système comprend le stockage sur disque ainsi que le stockage d'objets utilisé pour la hiérarchisation des données.
@@ -26,6 +27,7 @@ NetApp ne prend pas en charge le dépassement de la limite de capacité du syst�
 
 Pour certaines configurations, les limites de disque vous empêchent d'atteindre la limite de capacité en utilisant uniquement les disques.  Dans ces cas, vous pouvez atteindre la limite de capacité en https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/concept-data-tiering.html["hiérarchisation des données inactives vers le stockage d'objets"^] .  Reportez-vous aux limites de capacité et de disque ci-dessous pour plus de détails.
 
+[[cap-license-aws]]
 .Limite de capacité pour les licences basées sur la capacité
 Avec des licences basées sur la capacité, chaque système Cloud Volumes ONTAP prend en charge la hiérarchisation du stockage d'objets. La capacité totale à plusieurs niveaux peut évoluer jusqu'à la limite de compartiment du fournisseur de cloud. Bien que la licence n'impose pas de restrictions de capacité, vous devez suivre les https://www.netapp.com/pdf.html?item=/media/17239-tr-4598.pdf["Bonnes pratiques de FabricPool"^] pour garantir des performances, une fiabilité et une rentabilité optimales lors de la configuration et de la gestion de la hiérarchisation. Se référer à la  https://docs.aws.amazon.com/AmazonS3/latest/userguide/BucketRestrictions.html["Documentation AWS"^] pour plus d'informations.
 
@@ -59,6 +61,7 @@ Non, ce n'est pas le cas. Les données d'une paire AWS HA sont mises en miroir d
 
 
 
+[[aggregate-limits]]
 == Limites globales
 
 Cloud Volumes ONTAP utilise les volumes EBS comme disques et les regroupe en _agrégats_.  Les agrégats permettent de stocker des volumes.
@@ -97,6 +100,7 @@ Remarques :
 
 
 
+[[disk-and-tiering-limits-by-ec2-instance]]
 == Limites de disque et de hiérarchisation par instance EC2
 
 Les limites de capacité sont différentes selon la famille de types d'instances EC2 que vous utilisez et selon que vous utilisez un système à nœud unique ou une paire HA.
@@ -113,6 +117,7 @@ Les limites n'incluent pas le disque de démarrage et le disque racine.
 
 
 
+[[limits-for-different-deployment-modes-of-capacity-based-licensing]]
 === Limites pour les différents modes de déploiement des licences basées sur la capacité
 
 Les limites de disque suivantes s'appliquent aux systèmes Cloud Volumes ONTAP qui utilisent un package de licence basé sur la capacité. https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/concept-licensing.html["En savoir plus sur les options de licence Cloud Volumes ONTAP"^]
@@ -168,6 +173,7 @@ NOTE: Pour connaître la capacité maximale du système et les limites de capaci
 
 
 
+[[limits-for-different-deployment-modes-of-node-based-licensing]]
 === Limites des différents modes de déploiement des licences basées sur les nœuds
 
 Les limites de disque suivantes s'appliquent aux systèmes Cloud Volumes ONTAP qui utilisent des licences basées sur les nœuds, qui constituent le modèle de licence de la génération précédente qui vous permettait d'octroyer une licence Cloud Volumes ONTAP par nœud. Les licences basées sur les nœuds sont toujours disponibles pour les clients existants.
@@ -272,6 +278,7 @@ Les régions AWS Secret Cloud et Top Secret Cloud prennent en charge les achats 
 
 
 
+[[storage-vm-limits]]
 == Limites de stockage des machines virtuelles
 
 Certaines configurations vous permettent de créer des machines virtuelles de stockage supplémentaires (SVM) pour Cloud Volumes ONTAP.
@@ -316,6 +323,7 @@ Les machines virtuelles de stockage que vous configurez pour la reprise après s
 
 
 
+[[storage-vm-limit-by-ec2-instance-type]]
 === Limite de stockage de machines virtuelles par type d'instance EC2
 
 Lorsque vous créez une machine virtuelle de stockage supplémentaire, vous devez allouer des adresses IP privées au port e0a.  Le tableau ci-dessous identifie le nombre maximal d'adresses IP privées par interface, ainsi que le nombre d'adresses IP disponibles sur le port e0a après le déploiement de Cloud Volumes ONTAP .  Le nombre d’adresses IP disponibles affecte directement le nombre maximal de machines virtuelles de stockage pour cette configuration.
@@ -417,6 +425,7 @@ Les instances répertoriées ci-dessous concernent les familles d’instances c5
 
 
 
+[[file-and-volume-limits]]
 == Limites de fichiers et de volumes
 
 [cols="22,22,56"]
@@ -459,6 +468,7 @@ Les instances répertoriées ci-dessous concernent les familles d’instances c5
 
 
 
+[[iscsi-storage-limits]]
 == Limites de stockage iSCSI
 
 [cols="3*"]
